@@ -1,0 +1,24 @@
+[PROJECT DEMO DOCUMENT: University Course Support System - CS 301]
+NOTE: This document contains technical support documentation for academic simulation.
+
+TECHNICAL SUPPORT AND SYSTEM TROUBLESHOOTING - CS 301
+
+1. Portal and LMS Login Issues:
+- Single Sign-On (SSO): Always use your primary university email (e.g., student@university.edu) to access the Canvas portal.
+- Duo Two-Factor Authentication: Ensure your mobile authenticator app is synced. If your device is replaced, contact the IT service desk immediately.
+- Browser Troubleshooting: Clear cookies and browser cache if you experience infinite redirection loops. Recommended browsers are Google Chrome (v120+) and Mozilla Firefox (v122+).
+
+2. File Upload Guidelines:
+- Maximum upload size is strictly 25 MB per submission.
+- Permitted file extensions: '.zip' for source code archives, and '.pdf' for written assignments or lab reports.
+- Do NOT upload executable binary files (.exe, .out, .o) or hidden system folders (.git, __MACOSX). Uploads containing binaries will fail auto-validation.
+- Ensure your zip archive preserves relative folder structures without extraneous nesting.
+
+3. Autograder Execution Environment:
+- The Linux autograder executes inside an isolated Docker container running Ubuntu 24.04 LTS with GCC 13.2 and Python 3.12.
+- Execution timeout: 30 seconds per individual test case. If your code enters an infinite loop, the test runner will abort with a 'Time Limit Exceeded' (TLE) status.
+- Memory ceiling: 512 MB per process. Exceeding this boundary triggers an Out-Of-Memory (OOM) SIGKILL error.
+
+4. University VPN & Lab Access:
+- Off-campus access to compute servers (cs-compute01.university.edu) requires connection to the University GlobalProtect VPN.
+- IT Helpdesk Contact: Phone: 555-0199 | Email: helpdesk@university.edu | Available 24/7.

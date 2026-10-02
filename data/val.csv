@@ -1,0 +1,25 @@
+text,intent
+I cannot play the lecture audio on Chrome or Firefox.,technical
+Can I get partial credit for problem 2?,grading
+When is the deadline to drop the course without penalty?,deadlines
+The autograder gives a memory limit exceeded error.,technical
+What textbook is required for this course?,general
+The auto-grader script is failing with an execution error.,technical
+Did the instructor push the deadline back to Sunday?,deadlines
+Where can I find course information?,general
+Where are the grading criteria documented?,grading
+How do I fix the permission denied error in the submission directory?,technical
+Where do I report a bug with the online submission system?,technical
+How do I clear my cache to fix the broken portal page?,technical
+Is Assignment 5 due before or after spring break?,deadlines
+Is the deadline for Project 1 this Friday or next Monday?,deadlines
+How is the course schedule structured across the semester?,general
+How are final course grades calculated?,grading
+I need general information about the course.,general
+How many students are enrolled in this lecture?,general
+Can I see the average and median grade for the midterm?,grading
+When do I have to submit my team member evaluation?,deadlines
+Who are the teaching assistants for this semester?,general
+What is the grading weight of homework assignments?,grading
+"My grade on the portal shows an incomplete, why?",grading
+How long do I have to submit after the portal opens?,deadlines

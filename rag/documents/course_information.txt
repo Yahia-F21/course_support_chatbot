@@ -1,0 +1,23 @@
+[PROJECT DEMO DOCUMENT: University Course Support System - CS 301]
+NOTE: This document contains course information for academic simulation.
+
+GENERAL COURSE INFORMATION AND POLICIES - CS 301
+
+1. Course Objectives and Description:
+CS 301 bridges the gap between hardware engineering and high-level software development. Students learn how software commands translate into machine instructions, how memory hierarchies affect algorithm performance, and how modern operating systems manage concurrent execution.
+
+2. Prerequisites:
+- Strict Prerequisite: Introduction to Computer Systems (CS 201) with a grade of C (2.0) or higher.
+- Strict Prerequisite: Data Structures and Algorithms (CS 210).
+- Working proficiency in C programming is assumed. Students unfamiliar with pointers, bitwise operations, and dynamic memory allocation should review tutorial material during week 1.
+
+3. Required Course Materials:
+- Textbook: 'Computer Systems: A Programmer's Perspective' (3rd Edition, Global Edition) by Randal E. Bryant and David R. O'Hallaron.
+- Software: GNU C Compiler (gcc), GDB debugger, Valgrind, and a POSIX-compliant Unix environment (Linux or WSL on Windows).
+- All lecture slide decks, lab assignment handouts, and sample code are distributed on the course homepage.
+
+4. Classroom Attendance and Conduct:
+- Lectures: Mondays & Wednesdays, 10:00 AM - 11:30 AM in Auditorium Hall A.
+- Labs: Fridays, 1:00 PM - 3:00 PM in Computer Lab 204.
+- In-class recording without instructor permission is prohibited.
+- For disability accommodations, contact the Office of Accessibility Services within the first two weeks of class.

@@ -1,0 +1,27 @@
+[PROJECT DEMO DOCUMENT: University Course Support System - CS 301]
+NOTE: This document contains assignment and submission rules for academic simulation.
+
+ASSIGNMENT RULES, DEADLINES & LATE POLICIES - CS 301
+
+1. Official Semester Schedule of Deadlines:
+- Homework 1: Due September 15, 2026 at 11:59 PM EST on Gradescope.
+- Project 1 (C Pointers and Memory Allocator): Due October 1, 2026 at 11:59 PM EST on Canvas.
+- Homework 2: Due October 5, 2026 at 11:59 PM EST on Gradescope.
+- Project 2 (Cache Simulator and Performance Tuning): Due October 20, 2026 at 11:59 PM EST on Canvas.
+- Midterm Examination: October 25, 2026 from 10:00 AM to 12:00 PM EST in Lecture Hall 101.
+- Homework 3: Due November 2, 2026 at 11:59 PM EST on Gradescope.
+- Project 3 (Multi-threaded Web Server with POSIX Threads): Due November 15, 2026 at 11:59 PM EST on Canvas.
+- Homework 4: Due November 28, 2026 at 11:59 PM EST on Gradescope.
+- Final Comprehensive Project: Due December 10, 2026 at 5:00 PM EST via GitHub Classroom.
+
+2. Late Submission Policy:
+- Grace Period: There is a strictly enforced 15-minute grace period on Canvas for network latency. Submissions timestamps at 12:00 AM to 12:15 AM will not be penalized.
+- 1-24 hours late: 10% penalty deduction from maximum possible score.
+- 25-48 hours late: 20% penalty deduction.
+- 49-72 hours late: 30% penalty deduction.
+- Over 72 hours late: 0 points awarded. No submissions accepted once solutions are posted.
+
+3. Academic Integrity & Collaboration:
+- All assignments must be your individual work unless explicitly designated as group projects.
+- Using AI code-generation tools to solve programming assignments without citation is an academic violation.
+- All code submissions are automatically screened using MOSS (Measure of Software Similarity).

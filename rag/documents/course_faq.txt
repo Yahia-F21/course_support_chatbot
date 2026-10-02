@@ -1,0 +1,22 @@
+[PROJECT DEMO DOCUMENT: University Course Support System - CS 301]
+NOTE: This document contains course FAQ specifications for academic simulation and chatbot evaluation.
+
+FREQUENTLY ASKED QUESTIONS (FAQ) - CS 301
+
+Q: What is CS 301?
+A: CS 301 is 'Advanced Computer Systems & Engineering', an upper-division undergraduate core course covering machine-level programming, caching, virtual memory, concurrency, and network programming.
+
+Q: Who is the instructor?
+A: The course is taught by Professor Alan Turing (email: turing@university.edu). Office hours are Tuesdays and Thursdays from 2:00 PM to 4:00 PM in Room 402, Computer Science Building, or via Zoom.
+
+Q: Who are the teaching assistants?
+A: The head TA is Grace Hopper (lab 204, Mondays & Wednesdays 10:00 AM - 12:00 PM). Graduate TAs include Claude Shannon and Ada Lovelace.
+
+Q: How can I contact course staff?
+A: For general conceptual questions, post on the course discussion forum. For personal inquiries, email cs301-staff@university.edu. Do not send direct messages on personal social media.
+
+Q: Are lectures recorded?
+A: Yes, all lectures are recorded via Panopto and uploaded to the LMS within 24 hours of lecture completion. Attendance in live lectures is strongly encouraged and counts for 5% of your final grade.
+
+Q: Can I audit this course or take it Pass/Fail?
+A: Auditing requires instructor written consent before the second week of the semester. Undergraduates may take the course Pass/Fail (P/F) if it is not used to fulfill primary Computer Engineering major core requirements.

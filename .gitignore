@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets and environment variables
+.env
+
+# Vector store index files (reproducible from documents)
+faiss_index/
+
+# OS specific files
+.DS_Store
+Thumbs.db

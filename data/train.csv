@@ -1,0 +1,193 @@
+text,intent
+What is the instructor's email address?,general
+I believe my essay was evaluated too harshly.,grading
+I cannot access the GitHub classroom repository link.,technical
+What should I do if I have to miss a lecture?,general
+The portal says file size exceeds maximum limit of 25MB.,technical
+Are there discussion sections every Friday?,general
+I cannot download the starter code zip file from the website.,technical
+I think there is a grading mistake on my quiz score.,grading
+The browser says the connection to the university portal is insecure.,technical
+Where do I submit my regrade form?,grading
+My quiz score is missing in the gradebook.,grading
+Why did I lose marks on question 3 of the midterm?,grading
+When is the deadline to apply for incomplete grade?,deadlines
+What is the policy on using AI tools like ChatGPT for homework?,general
+Will there be review sessions before the final exam?,general
+The online quiz froze and won't let me submit my answers.,technical
+How often are homework assignments given?,general
+What is the cutoff date for submitting Project 3?,deadlines
+I get an SSL certificate error when opening the course site.,technical
+Why does the portal say session expired while I was typing my quiz?,technical
+Are office hours held in person or over Zoom?,general
+When are draft submissions due for peer review?,deadlines
+What software or IDE do we need to install for the labs?,general
+Can non-majors enroll in this class?,general
+What edition of the textbook do we need to purchase?,general
+What should I do if I need disability accommodations?,general
+I am getting a 403 Forbidden error when trying to access lecture slides.,technical
+Is there a course discord or Slack channel for students?,general
+I cannot upload my assignment file.,technical
+Can I dispute the marks given on the oral presentation?,grading
+Can my assignment be reviewed by the teaching assistant?,grading
+What is the due date for Milestone 1?,deadlines
+The file upload progress bar gets stuck at 99 percent.,technical
+Can I audit this class without taking exams?,general
+Can I submit extra work to improve my grade?,grading
+What time will the portal close for Lab 5?,deadlines
+When will the professor post the midterm exam grades?,grading
+When is the submission deadline for the extra credit task?,deadlines
+Can you clarify the grading policy on late work?,grading
+What is the deadline to submit makeup labs?,deadlines
+When is the last day to submit the homework?,deadlines
+When is the final draft of the research paper due?,deadlines
+How long does it take for a regrade request to be processed?,grading
+When is the assignment due?,deadlines
+Can you tell me the submission date for Lab 3?,deadlines
+Can I use my free late pass on Project 3 deadline?,deadlines
+When is the peer evaluation submission due?,deadlines
+Can I meet with the TA to discuss my assignment grade?,grading
+Does the deadline follow Eastern Time or Pacific Time?,deadlines
+What is the policy regarding laptop use in class?,general
+Where can I find the weekly reading assignments?,general
+Where do I find the slides from yesterday's lecture?,general
+Can I enroll if I am currently on the waitlist?,general
+Can I submit my work 10 minutes past the deadline?,deadlines
+Where can I find sample exams from previous semesters?,general
+The submission portal does not accept zip archives.,technical
+What is the late submission policy if I submit after the deadline?,deadlines
+I am unable to clone the course repository over HTTPS.,technical
+I want to discuss my marks with the instructor.,grading
+Is attendance counted towards the final grade?,grading
+What date is the term paper due?,deadlines
+My uploaded file disappeared from the submission confirmation page.,technical
+Are lectures recorded and posted online for remote viewing?,general
+What is the deadline for regrade submissions?,deadlines
+What are the main learning objectives of this course?,general
+How do I reset my password for the course portal?,technical
+Is there any penalty if my regrade request is found invalid?,grading
+Where is the instructor's physical office on campus?,general
+What is the final cutoff for late submissions on Project 4?,deadlines
+When must we submit our code repository link?,deadlines
+Where is the lecture hall for Monday classes?,general
+Can you explain how the grading rubric for Project 2 works?,grading
+What programming languages will we be using this semester?,general
+Is attendance mandatory for all lab sessions?,general
+Can I bring a cheat sheet to the midterm exam?,general
+"Who grades the programming assignments, professor or TA?",grading
+When is the deadline for the reading response?,deadlines
+Is the project deadline midnight or 11:59 PM?,deadlines
+What is the letter grade scale for an 85 percent total?,grading
+Why can't I access the lab virtual machine?,technical
+Can I submit my assignment two days late with a penalty?,deadlines
+Is there a dress code or safety requirement for the hardware lab?,general
+The course calendar is not syncing with my Google Calendar.,technical
+What are the prerequisites for enrolling in this class?,general
+Where are the TA office hours located?,general
+What is the deadline to sign up for exam time slots?,deadlines
+The code autograder fails to compile my C++ file.,technical
+When is the deadline for submitting homework solutions?,deadlines
+What is the exact deadline timestamp for the midterm take-home?,deadlines
+Can I request a regrade for my assignment?,grading
+When should I submit Project 2?,deadlines
+How does peer review impact my assignment score?,grading
+How many credit hours is this computer engineering course?,general
+Why was my test marked zero even though I submitted?,grading
+Is there a grace period after the assignment deadline?,deadlines
+Is the project submission due at 5 PM or 11:59 PM?,deadlines
+When is the final code check-in deadline?,deadlines
+Why was I penalized 5 marks for late submission?,grading
+What is the attendance policy for lectures and discussion sections?,general
+Is there a midterm exam or only a final project?,general
+Is participation graded every week?,grading
+How do I contact the instructor or teaching assistants?,general
+Can I turn in the assignment tomorrow morning without penalty?,deadlines
+The submission portal is broken.,technical
+Why is the submission button disabled on Canvas?,technical
+The discussion board forum is not loading on my browser.,technical
+Can I get an extension on the regrade deadline?,grading
+Was question 4 on the exam marked with partial marks?,grading
+What is the due date for the midterm practice set?,deadlines
+The web portal shows an error code 502 Bad Gateway.,technical
+When will my grade be released for Project 1?,grading
+Can I get permission to take this course concurrently with the prerequisite?,general
+Are grades posted on Canvas or the course website?,grading
+Is the grading scheme available on the syllabus?,grading
+Will there be any deadline extensions for Project 2?,deadlines
+When is the presentation slides submission deadline?,deadlines
+My homework 4 grade seems wrong according to the rubric.,grading
+At what time does the submission link close for Homework 2?,deadlines
+Is the textbook available in the university library?,general
+Why did I get marked down on the algorithm design section?,grading
+How many projects will we complete throughout the semester?,general
+Are there tutoring services available for this class?,general
+Why did my group partner receive a different grade than me?,grading
+Why was my answer marked wrong?,grading
+Can I get a deadline extension due to medical illness?,deadlines
+Can I view the course syllabus before officially registering?,general
+Can IT support help me reset my course website access?,technical
+What is the absolute deadline for all coursework this semester?,deadlines
+How do I check my current grade percentage?,grading
+The autograder container ran out of disk space.,technical
+What date is the group progress report due?,deadlines
+Is there an extension on the lab submission due to server outage?,deadlines
+Tell me about this course.,general
+The video player for the recorded lecture is not loading.,technical
+My login credentials are not accepted on the LMS portal.,technical
+Will there be extra credit opportunities to boost my grade?,grading
+I cannot log into the course website.,technical
+I cannot open the syllabus PDF document on the website.,technical
+I submitted my file but the portal shows zero bytes uploaded.,technical
+How can I upload multiple files if the portal only takes one?,technical
+What are the expectations for classroom participation?,general
+The course website gives me an internal server error.,technical
+The submission page shows a blank white screen.,technical
+Can I work with a partner on course assignments?,general
+Are the lowest two homework scores dropped from grading?,grading
+What grade do I need on the final to pass the course?,grading
+What topics will be covered on the midterm exam?,general
+Why is the lab server refusing my SSH connection?,technical
+Can I request a grade review for Assignment 3?,grading
+I cannot see the course page on my student dashboard.,technical
+My account has been locked due to too many failed login attempts.,technical
+The course website seems to be down for maintenance.,technical
+When do we need to submit our project proposal?,deadlines
+Is the project milestone due this week?,deadlines
+How much does the final project contribute to the overall grade?,grading
+How many late days do we have for assignments this semester?,deadlines
+I lost my quiz responses because the portal logged me out.,technical
+What time is Assignment 1 due tonight?,deadlines
+Is the final exam curved or graded on a fixed scale?,grading
+What topics does this course cover?,general
+Is there a deadline to submit regrade requests?,grading
+I get a 500 error every time I click on Assignment 2.,technical
+I cannot view the feedback PDF attached to my graded assignment.,technical
+Are homework submissions accepted after the due date?,deadlines
+Did the instructor finish grading the makeup exams?,grading
+What is the project deadline?,deadlines
+The university SSO single sign-on page is giving a timeout.,technical
+The autograder test suite timed out on my code.,technical
+When is the due date for Quiz 4?,deadlines
+What happens if my regrade request is rejected?,grading
+Can I ask for a regrade if the TA made a calculation error?,grading
+What is the policy on academic integrity and collaboration?,general
+When is the deadline to submit the lab demo video?,deadlines
+Why was my submission marked as plagiarized when it is my code?,grading
+The portal rejected my PDF submission saying invalid format.,technical
+Two-factor authentication is not sending me the verification code.,technical
+Does this course count toward the Computer Engineering degree requirements?,general
+When and where are the professor's office hours held?,general
+I cannot submit because the webpage throws a JavaScript error.,technical
+The autograder environment has an outdated version of Python.,technical
+What happens during the first week of class?,general
+I cannot connect to the university VPN to access lab servers.,technical
+The LMS mobile app is not syncing with my desktop view.,technical
+The auto-grading runner threw a segfault on test case 1.,technical
+Can an extension be granted for religious holidays?,deadlines
+Can I switch to a different lab section?,general
+Are there any guest lectures scheduled this term?,general
+My file upload keeps failing with a network timeout.,technical
+Where can I see the rubric used for grading the project?,grading
+I submitted the correct answer but got zero points.,grading
+Will my quiz be regraded after the answer key correction?,grading
+How many marks is the final project worth?,grading

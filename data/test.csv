@@ -1,0 +1,25 @@
+text,intent
+Is the final project due on the last day of classes?,deadlines
+What is the deadline to form project teams?,deadlines
+Where can I read the full course syllabus?,general
+My submission was rejected because the filename contained spaces.,technical
+When is the quiz closing date?,deadlines
+How do I appeal my score on the midterm exam?,grading
+The course Zoom link says meeting ID is invalid.,technical
+Who should I contact regarding an incorrect quiz mark?,grading
+My assignment submission shows as corrupted on the portal.,technical
+When does the online quiz expire?,deadlines
+The LMS isn't working.,technical
+What background knowledge is assumed for this class?,general
+I am stuck on an infinite loading spinner on the submission page.,technical
+Can I take this course as pass/fail instead of a letter grade?,general
+The quiz page crashed in the middle of my test.,technical
+Who is the primary instructor for this course?,general
+Why was marks deducted on my lab report?,grading
+Do quizzes count for 20 percent of the grade?,grading
+Why did I get a deduction for code formatting?,grading
+When is the deadline for the final exam report?,deadlines
+Can high school AP credits waive the prerequisite?,general
+Has the homework deadline been extended by the professor?,deadlines
+Where do we meet for the lab session this Wednesday?,general
+Why did I lose points for not commenting my code?,grading
