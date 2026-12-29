@@ -17,7 +17,7 @@ The app opens on a chat window with a live diagnostics sidebar. Every turn updat
 | ![A deadline question answered in the UI](docs/demo/05-streamlit-deadline-answer.png) | ![A technical question answered in the UI](docs/demo/06-streamlit-technical-answer.png) |
 | "When is project 2 due?" → `deadlines` at 99.99% confidence, Deadline Agent, one `search_docs` RAG call | "The submission portal returns a 500 error" → `technical` at 99.97% confidence, Technical Agent, one `search_docs` RAG call |
 
-![The diagnostics sidebar with its settings open](docs/demo/07-streamlit-sidebar.png)
+<img src="docs/demo/07-streamlit-sidebar.png" width="320" alt="The diagnostics sidebar with its settings open">
 
 The sidebar also holds the settings: a confidence threshold slider (0.10 to 0.95, default 0.60) and a button that resets the chat and the conversation memory.
 
