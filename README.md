@@ -6,6 +6,23 @@ A course assistant for CS 301 that answers student questions about deadlines, gr
 
 [Watch the full run (15s)](docs/demo/chatbot-demo.mp4) · [Raw run stream](docs/demo/run-stream.txt)
 
+## The Streamlit interface
+
+![The CS 301 support chatbot running in Streamlit](docs/demo/04-streamlit-ui.png)
+
+The app opens on a chat window with a live diagnostics sidebar. Every turn updates the sidebar with the classifier's predicted intent and confidence, the agent the router picked, the tool call it made, the active LLM provider and the turn count.
+
+| Answered by the Deadline Agent | Answered by the Technical Agent |
+|---|---|
+| ![A deadline question answered in the UI](docs/demo/05-streamlit-deadline-answer.png) | ![A technical question answered in the UI](docs/demo/06-streamlit-technical-answer.png) |
+| "When is project 2 due?" → `deadlines` at 99.99% confidence, Deadline Agent, one `search_docs` RAG call | "The submission portal returns a 500 error" → `technical` at 99.97% confidence, Technical Agent, one `search_docs` RAG call |
+
+![The diagnostics sidebar with its settings open](docs/demo/07-streamlit-sidebar.png)
+
+The sidebar also holds the settings: a confidence threshold slider (0.10 to 0.95, default 0.60) and a button that resets the chat and the conversation memory.
+
+The screenshots are real captures of `streamlit run app.py`. The answer text in them comes from the built-in demo fallback because no provider key is configured in this environment, while classification, routing, tool calls and retrieval are real.
+
 ## How it works
 
 ```
@@ -26,10 +43,9 @@ Verified on this machine, with the output committed as [`docs/demo/run-stream.tx
 - **Classifier evaluation on the held-out test set** (`python3 -m classifier.evaluate`): 24 test questions, accuracy **0.8333**, macro F1 **0.8362**, macro precision 0.8452, macro recall 0.8333, mean confidence 0.9017. Confusion matrix written to `reports/confusion_matrix.png`.
 - **Classification of live queries:** "When is project 2 due?" → `deadlines` (0.9999), "How is the final exam graded?" → `grading` (0.9702), "The submission portal returns a 500 error" → `technical` (0.9997), "What are your office hours?" → `general` (0.9999).
 - **Full router pass for three questions:** correct intent, correct specialist (Deadline Agent, Grading Agent, Technical Agent), and a real RAG tool call each time (`search_docs`), with the answer text returned through the agent.
+- **The Streamlit UI**, captured above: the chat window, two answered questions with the sidebar diagnostics they produced, and the settings panel.
 
-**Not verified: the LLM leg with a live model.** No `GROQ_API_KEY` and no Ollama daemon exist here, so every answer above came from the built-in demo fallback, which returns fixed strings. The router reports this itself in the `llm_provider` field ("Demo Simulation"), and the demo output shows it. So the plumbing is real (classification, routing, retrieval, agent execution) but the wording of the answers is canned, not generated. With a key in `.env`, the same path calls Groq instead and the answers become model output.
-
-The Streamlit UI (`app.py`) was not screenshotted: it needs the same LLM configuration to be worth showing, and a screenshot of the demo fallback would misrepresent the app.
+**Not verified: the LLM leg with a live model.** No `GROQ_API_KEY` and no Ollama daemon exist here, so every answer above came from the built-in demo fallback, which returns fixed strings. The router reports this itself in the `llm_provider` field ("Demo Simulation"), and the demo output and the sidebar screenshots show it. So the plumbing is real (classification, routing, retrieval, agent execution) but the wording of the answers is canned, not generated. With a key in `.env`, the same path calls Groq instead and the answers become model output.
 
 ## Run it
 
@@ -53,7 +69,7 @@ rag/                   document loading, embeddings, FAISS vector store, retriev
 models/                trained classifier checkpoint and vocabulary
 data/                  train/val/test splits and the data generator
 reports/               evaluation artefacts (confusion matrix)
-docs/demo/             demo video, GIF, stills, raw run stream
+docs/demo/             demo video, GIF, stills, Streamlit UI screenshots, raw run stream
 demo_run.py            the demo driver used for the recording
 ```
 
